@@ -1,0 +1,5 @@
+{
+  "name": "NetLogAI",
+  "description": "ผู้ช่วยวิเคราะห์ Log อุปกรณ์เครือข่ายอัจฉริยะด้วย AI (Router, Switch, Firewall) พร้อม Dashboard แสดงสถานะและความผิดปกติ",
+  "requestFramePermissions": []
+}
